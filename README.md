@@ -8,7 +8,7 @@
 
 👉 **https://q1dw83.github.io/qmqz-weapons/**
 
-按系列浏览全部武器，支持名称搜索、武器类型筛选、按伤害/射速/精度/穿甲/跑动/英雄打击/弹匣容量排序；点击卡片查看大图（含多皮肤）和完整属性。页面为纯静态（`index.html` + `app.js` + `style.css`），本地可用 `python3 -m http.server` 预览。新增截图后运行 `python3 tools/build_shots_index.py` 更新 `shots_index.json`（缩略图与皮肤图索引）；提交前运行 `python3 tools/validate.py` 做一致性检查（字段完整、重名、截图与索引同步，出错返回非 0）。
+按系列浏览全部武器，支持名称搜索、武器类型筛选、按伤害/射速/精度/穿甲/跑动/英雄打击/弹匣容量排序；点击卡片查看大图（含多皮肤）和完整属性。页面为纯静态（`index.html` + `app.js` + `style.css`），本地可用 `python3 -m http.server` 预览。新增截图后运行 `python3 tools/build_shots_index.py` 更新 `shots_index.json`（缩略图与皮肤图索引）；提交前运行 `python3 tools/validate.py` 做一致性检查（字段完整、重名、截图与索引同步，出错返回非 0）。新增截图如体积较大，可运行 `python3 tools/compress_shots.py` 压缩（JPEG q85 progressive，仅当更小时才替换，可重复执行）。
 
 ## 内容
 
